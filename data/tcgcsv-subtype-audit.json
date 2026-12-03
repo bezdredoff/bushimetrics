@@ -1,51 +1,30 @@
 {
   "schemaVersion": 1,
   "status": "vetted-subtype-matching-v1",
-  "retrievedAt": "2026-12-01T21:11:47.122687+00:00",
-  "matchedPrintings": 2055,
+  "retrievedAt": "2026-12-03T02:24:18.894608+00:00",
+  "matchedPrintings": 2058,
   "sourceStats": {
     "groups": 179,
     "products": 32559,
-    "pricedRows": 30491,
-    "exactNumber": 2077,
+    "pricedRows": 30493,
+    "exactNumber": 2074,
     "missingNumber": 920,
     "unmatchedNumber": 29069,
-    "duplicateProducts": 11,
+    "duplicateProducts": 8,
     "subtypeRejections": {
-      "missing-price": 493
+      "missing-price": 496
     },
     "subtypeSelection": {
-      "preferred-normal": 1313,
+      "preferred-normal": 1310,
       "single-opposite-subtype-unverified-treatment": 764
     },
-    "collisionCodeGroups": 11,
+    "collisionCodeGroups": 8,
     "collisionExamples": [
       {
         "collectorCode": "NK/WE22-E03",
         "productIds": [
           121689,
           121690
-        ]
-      },
-      {
-        "collectorCode": "NK/WE22-E08",
-        "productIds": [
-          121699,
-          121700
-        ]
-      },
-      {
-        "collectorCode": "NK/WE22-E24",
-        "productIds": [
-          121733,
-          121734
-        ]
-      },
-      {
-        "collectorCode": "NK/WE22-E27",
-        "productIds": [
-          121739,
-          121740
         ]
       },
       {
@@ -98,7 +77,7 @@
         ]
       }
     ],
-    "matchedCards": 2055,
+    "matchedCards": 2058,
     "failures": 0
   },
   "note": "Normal and Foil selections require rarity-aware product subtype data. Only one unspecified subtype is provisional; conflicting vendor products for a collector number are excluded. Older cached records are not retroactively validated."
