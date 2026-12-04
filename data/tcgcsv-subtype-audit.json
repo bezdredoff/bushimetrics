@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "status": "vetted-subtype-matching-v1",
-  "retrievedAt": "2026-12-03T02:24:18.894608+00:00",
-  "matchedPrintings": 2058,
+  "retrievedAt": "2026-12-04T04:22:30.814822+00:00",
+  "matchedPrintings": 2061,
   "sourceStats": {
     "groups": 179,
     "products": 32559,
-    "pricedRows": 30493,
-    "exactNumber": 2074,
+    "pricedRows": 30406,
+    "exactNumber": 2077,
     "missingNumber": 920,
     "unmatchedNumber": 29069,
     "duplicateProducts": 8,
     "subtypeRejections": {
-      "missing-price": 496
+      "missing-price": 493
     },
     "subtypeSelection": {
-      "preferred-normal": 1310,
-      "single-opposite-subtype-unverified-treatment": 764
+      "preferred-normal": 1314,
+      "single-opposite-subtype-unverified-treatment": 763
     },
     "collisionCodeGroups": 8,
     "collisionExamples": [
@@ -77,7 +77,7 @@
         ]
       }
     ],
-    "matchedCards": 2058,
+    "matchedCards": 2061,
     "failures": 0
   },
   "note": "Normal and Foil selections require rarity-aware product subtype data. Only one unspecified subtype is provisional; conflicting vendor products for a collector number are excluded. Older cached records are not retroactively validated."
