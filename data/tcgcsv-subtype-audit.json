@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "status": "vetted-subtype-matching-v1",
-  "retrievedAt": "2026-12-04T04:22:30.814822+00:00",
+  "retrievedAt": "2026-12-05T12:01:22.530371+00:00",
   "matchedPrintings": 2061,
   "sourceStats": {
     "groups": 179,
-    "products": 32559,
-    "pricedRows": 30406,
+    "products": 32874,
+    "pricedRows": 30719,
     "exactNumber": 2077,
     "missingNumber": 920,
-    "unmatchedNumber": 29069,
+    "unmatchedNumber": 29384,
     "duplicateProducts": 8,
     "subtypeRejections": {
       "missing-price": 493
