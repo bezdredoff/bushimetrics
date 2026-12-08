@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T13:33:21.947489+00:00",
-  "snapshots": 52,
+  "generatedAt": "2026-12-08T14:32:40.758566+00:00",
+  "snapshots": 53,
   "earliestSnapshot": "2026-10-16",
-  "latestSnapshot": "2026-12-07",
+  "latestSnapshot": "2026-12-08",
   "modelVersions": [
     "0.7-peer-fair-value",
     "0.9-evidence-gated-iq-peer-fair-v0.8"
@@ -48,16 +48,16 @@
         },
         {
           "modelVersion": "0.9-evidence-gated-iq-peer-fair-v0.8",
-          "candidateDatePairs": 21,
+          "candidateDatePairs": 22,
           "currencies": {
             "EUR": {
               "observations": 0,
               "eligibleStartDates": 0,
-              "excludedComparisons": 201099,
+              "excludedComparisons": 210673,
               "exclusionReasons": {
-                "invalid-or-missing-numeric-price-or-forecast": 128376,
-                "missing-future-card-printing": 672,
-                "missing-verified-physical-source-identity": 72051
+                "invalid-or-missing-numeric-price-or-forecast": 134496,
+                "missing-future-card-printing": 695,
+                "missing-verified-physical-source-identity": 75482
               },
               "status": "pending",
               "mae": null,
@@ -67,13 +67,13 @@
             "USD": {
               "observations": 0,
               "eligibleStartDates": 0,
-              "excludedComparisons": 201099,
+              "excludedComparisons": 210673,
               "exclusionReasons": {
-                "invalid-or-missing-numeric-price-or-forecast": 163683,
-                "missing-future-card-printing": 672,
-                "missing-verified-physical-source-identity": 13353,
-                "provider-explicitly-marked-stale": 3423,
-                "undated-provider-observation": 19968
+                "invalid-or-missing-numeric-price-or-forecast": 171477,
+                "missing-future-card-printing": 695,
+                "missing-verified-physical-source-identity": 13989,
+                "provider-explicitly-marked-stale": 3586,
+                "undated-provider-observation": 20926
               },
               "status": "pending",
               "mae": null,
