@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "vetted-identity-matching-v1",
-  "priceGuideCreatedAt": "2026-12-08T01:24:13+0100",
-  "cacheRetrievedAt": "2026-12-08T14:30:55.171515+00:00",
+  "priceGuideCreatedAt": "2026-12-09T01:36:18+0100",
+  "cacheRetrievedAt": "2026-12-09T16:50:32.176052+00:00",
   "matchedPrintings": 7440,
   "pricedPrintings": 7440,
   "sourceStats": {
@@ -10,11 +10,11 @@
     "publishedProducts": 28140,
     "priceRows": 29231,
     "productsWithoutPrice": 0,
-    "invalidPriceRows": 3767,
+    "invalidPriceRows": 3766,
     "explicitNumberNotFound": 0,
     "explicitNumberAmbiguous": 0,
     "explicitRarityConflict": 0,
-    "insufficientIdentity": 16423,
+    "insufficientIdentity": 16424,
     "unmatchedProducts": 0,
     "ambiguousProducts": 0,
     "duplicateSourceRows": 0,
@@ -791,7 +791,7 @@
     },
     "titleOnlyProvisional": 7440,
     "numberMatched": 0,
-    "rejectedProductRows": 16423,
+    "rejectedProductRows": 16424,
     "notes": [
       "A Cardmarket trend value is a price guide, not a verified completed sale.",
       "Explicit collector numbers that do not match this catalog never fall back to title.",
