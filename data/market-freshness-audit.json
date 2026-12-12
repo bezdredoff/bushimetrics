@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:41:01.938018+00:00",
+  "generatedAt": "2026-12-12T18:20:17.109291+00:00",
   "staleAfterDays": 14,
   "currencies": {
     "USD": {
-      "priced": 2301,
+      "priced": 2302,
       "fresh": 0,
       "stale": 253,
-      "undated": 2048,
+      "undated": 2049,
       "invalid-or-future-date": 0
     },
     "EUR": {
@@ -34,8 +34,8 @@
     {
       "currency": "USD",
       "name": "TCGCSV / TCGplayer price guide",
-      "priced": 2048,
-      "undated": 2048
+      "priced": 2049,
+      "undated": 2049
     }
   ],
   "notes": [
